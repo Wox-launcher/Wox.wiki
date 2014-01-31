@@ -1,1 +1,1 @@
-Welcome to the WinAlfred wiki!
+Welcome to the Wox wiki!
