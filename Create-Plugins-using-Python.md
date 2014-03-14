@@ -83,4 +83,9 @@ Now, the file structure should be like this:
 * Additional notes  
   1. Python file name **should not** use Chinese name, please use English name.
   2. Currently, you can't invoke Wox public APIs(like changeQuery,showMsg...) in python plugin.
-  3. About python thridparty packages, If your python plugin uses thirdparty packages, you must tell users to install those packages before using your plugin. Currently, Wox will not handle this kind of works.
+  3. About python thridparty packages, If your python plugin uses thirdparty packages, you must tell users to install those packages before using your plugin. Currently, Wox will not handle this kind of works.  
+
+
+***
+
+After you complete your plugin. You can copy the plugin into `<WoxDirectory>\Plugins\<YourPluginDirectory> `and restart Wox to take effect. Or you can share your plugin using [Wox Plugins](http://www.getwox.com/plugin/upload)
