@@ -1,9 +1,9 @@
-WinAlfred now supporting following command arguments.
+Wox now supporting following command arguments.
 
-* `WinAlfred.exe reloadWorkflows`
+* `wox.exe realodPlugins`
 
-    This command will reload all workflows. This typically used after you copied a new workflow into workflow directory, and you want to use the new installed workflow without restarting WinAlfred. WinAlfred.WorkflowInstaller.exe uses this command.
+    This command will reload all plugins. This typically used after you copied a new plugin into plugin directory, and you want to use the new installed plugin without restarting Wox. 
 
-* `WinAlfred.exe query <yourQuery>`
+* `wox.exe query <yourQuery>`
 
     This command will auto query the keywords you passed in.
