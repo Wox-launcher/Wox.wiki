@@ -1,7 +1,8 @@
 It's easy to create a python plugin for Wox.
 
 * Create a plugin.json file  
-This file is used to config your plugin infos. The format of config file uses json format.
+This file is used to config your plugin infos. The format of config file uses json format. 
+**remove comments in plugin.json when writing your config**
 ```
 {
     "ID":"D2D2C23B084D411DB66FE0C79D6C2A6H",   //Plugin Unique ID
