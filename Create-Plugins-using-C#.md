@@ -19,8 +19,9 @@ This file is used to config your plugin infos. The format of config file uses js
   
 
 * Create your plugin project
-  1. Create a new c# library project and add `Wox.Plugin.dll` as the reference. (Normally, you can get this dll by searching wox in nuget)
-  2. Create a new class and implement `IPlugin` interface. like this  
+  1. Create a new c# library project  (make sure to target .NET 3.5).
+  2. Add `Wox.Plugin.dll` as the reference (Normally, you can get this dll by searching wox in nuget)
+  3. Create a new class and implement `IPlugin` interface. like this  
 ```csharp
  public class Main : IPlugin
  {
