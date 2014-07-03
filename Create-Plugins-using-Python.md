@@ -13,6 +13,7 @@ This file is used to config your plugin infos. The format of config file uses js
     "Version":"1.0",                           //Plugin version. should be a double
     "Language":"python",                       //Plugin type. In python case, you should use "python"
     "Website":"http://www.getwox.com",         //Plugin website
+    "IcoPath": "Images\\pic.png",              //Your plugin Ico, This Ico will displayed in Plugin setting dialog.
     "ExecuteFileName":"main.py"                //Main Python Execute file
 }
 ```  
