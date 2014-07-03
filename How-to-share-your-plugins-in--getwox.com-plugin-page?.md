@@ -1,0 +1,1 @@
+Please refer to [https://github.com/qianlifeng/Wox.Plugins](https://github.com/qianlifeng/Wox.Plugins)
