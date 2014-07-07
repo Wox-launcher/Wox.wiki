@@ -6,7 +6,6 @@ If you want to install a plugin, you can first get the plugin name in getwox.com
 
 Install plugin manually
 ======
-If the plugin you found isn't in getwox.com. You can download the plugin and double click to install.   
+If the plugin you found isn't in getwox.com. You can download the plugin and drag drop the file to Wox.   
 **Note:**
 * a valid plugin should be ends with .wox
-* if your system can't recognize the .wox when you double click the plugin, you should first click the **enable plugin installer ** button in the setting dialog ([how to open setting dialog](https://github.com/qianlifeng/Wox/wiki/How-to-open-setting-dialog)).
