@@ -1,1 +1,2 @@
-Currently, Wox didn't provide a button in the UI to open setting dialog. If you want to open setting dialog. **search "setting" in wox**, Then you will find a item named `Wox Setting`.
+1. **search "setting" in wox**, Then you will find a item named `Setting`.
+2. Right click the Wox tray Icon, and click setting item.
