@@ -1,9 +1,14 @@
-**Support search programs:**
-<img src="http://ww1.sinaimg.cn/large/5d7c1fa4gw1ecck7d5uaxg20zk0m8wx1.gif" />
+**Support search programs:**  
+<img src="http://ww1.sinaimg.cn/large/e57da4e9jw1eihxawta53j20o50hr0v5.jpg" width="650" />
 
-**Support search chrome bookmarks:**
-<img src="http://ww3.sinaimg.cn/large/5d7c1fa4gw1ecck0cvgl4g20zk0m8dxt.gif"/>
 
-**Most important, support plugins:**
-<img src="http://ww4.sinaimg.cn/large/684a4a64gw1ec8rwdmqvbg20zk0m8qih.gif"/>
-<img src="http://ww1.sinaimg.cn/large/5d7c1fa4gw1ecv3iu9d1ug20zk0m8ki7.gif"/>
+**Support web searches**  
+<img src="http://ww2.sinaimg.cn/large/e414d3e9jw1eihxau7v5hj20h00at3z4.jpg" width="650" />
+
+
+**Support themes:**  
+<img src="http://ww4.sinaimg.cn/large/dce4a41ejw1eihxasmnxej20j209wta2.jpg" width="650" />
+
+
+**Most important, support plugins:**  
+<img src="http://ww1.sinaimg.cn/large/dce48faejw1eihxaxsv42j20hi0ap755.jpg" width="650" />
