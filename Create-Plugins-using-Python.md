@@ -57,7 +57,9 @@ if __name__ == "__main__":
     HackerNews()
 
 ```
-Your python class must inherit from [Wox object](https://github.com/qianlifeng/Wox/blob/master/PythonHome/wox.py). Wox class is a built-in module inside python environment(Wox packed the whole python environment, so users don't need to install python anymore). Currently, we pre-installed the requests and beautifulsoup4 module. We will also allow users to install custom modules with pip in the following releases.  
+Your python class must inherit from [Wox object](https://github.com/qianlifeng/Wox/blob/master/PythonHome/wox.py). Wox class is a built-in module inside python environment(Wox packed the whole python environment, so users don't need to install python anymore).   
+
+Currently, we pre-installed the requests and beautifulsoup4 module. We will also allow users to install custom modules with pip in the following releases.  
 
 In your python class, you **must** implement the query funciton and return a list of results to Wox.
 ```
