@@ -10,7 +10,7 @@
   * **Programs**
   * **System Commands**
   * **Third-party Indicator**
-
 3. **Plugins**
 4. **Themes**
 5. **Hotkeys**
+6. **Proxy**
