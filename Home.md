@@ -1,10 +1,10 @@
-# Most Asked Questions  
-
-1. **How to install plugin?**  
-
-  Refer to [https://github.com/qianlifeng/Wox/wiki/How-to-install-Plugins](https://github.com/qianlifeng/Wox/wiki/How-to-install-Plugins)  
+#Wox Roadmap  
+The Roadmap aims to set out when certain features will appear. It reduces in clarity the further we go into the future, and is constantly being added to as we move forward.  
 
 
-2. **How to open setting dialog?**  
+#Milestone 2 - Version 1.1.0 :o: 
+1. Auto upgrade function #163
 
-  Refer to [https://github.com/qianlifeng/Wox/wiki/How-to-open-setting-dialog](https://github.com/qianlifeng/Wox/wiki/How-to-open-setting-dialog)  
+#Past Milestones
+###Milestone 1 - Version 1.0.0  
+First release of Wox
