@@ -67,5 +67,10 @@ results.append({"Title": title ,"SubTitle":title, "IcoPath":"Images/app.ico","Js
 ```
 look at this line, the `JsonRPCAction` was the action when user select this item. You can set the method to a python function name inside your class or a Wox public API like `Wox.ChangeQuery`  
 
+In your main python file, you **must** have the following lines, making your python code is executable.
+```
+if __name__ == "__main__":
+    HackerNews()
+```
 
 * After you complete your plugin. You can copy the plugin into `<WoxDirectory>\Plugins\<YourPluginDirectory> `and restart Wox to take effect. Or you can share your plugin using [Wox Plugins](http://www.getwox.com/plugin)
