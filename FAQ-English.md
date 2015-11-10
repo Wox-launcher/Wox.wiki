@@ -1,6 +1,6 @@
 # How to report bug
 
-1. Please provide Wox version
+1. Please specify Wox version
   - If you download from Appveyor, please specify **build number**
   - If you checkout from master/dev branch, please specify **commit number**
 2. Please describe the steps to **reproduce** the bug
