@@ -1,6 +1,10 @@
 # How to report bug
 Please report bug in [Github Issue](https://github.com/Wox-launcher/Wox/issues). Don't go to forums.
 
+
+Before you report bug, please try latest build: [history](https://ci.appveyor.com/project/qianlifeng/wox/history)     (top green build -> artifacts -> release-binary.zip).
+
+
 1. Please specify Wox version
   - If you download from Appveyor, please specify **build version** (e.g. 1.2.0.550)
   - If you checkout from master/dev branch, please specify **commit number**
