@@ -1,6 +1,8 @@
 # 如何汇报 bug
 请在 [Github Issue](https://github.com/Wox-launcher/Wox/issues) 汇报 bug, 不要去论坛。
 
+报 bug 之前, 请试一下最新的 build: [history](https://ci.appveyor.com/project/qianlifeng/wox/history)     (top green build -> artifacts -> release-binary.zip).
+
 1. 请提供 Wox 版本
   - 如果你是从 Appveyor 下载的，请提供 **build version** (e.g. 1.2.0.550)
   - 如果你是从 master/dev branch checkout 的，请提供 **commit number**
