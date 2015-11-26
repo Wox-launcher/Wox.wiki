@@ -6,6 +6,7 @@ Before you report any bugs, please try [latest build](#how-to-install-latest-bui
 
 1. Please specify Wox version
   - If you download from Appveyor, please specify **build number** (e.g. 1.2.0.550)
+  ![master branch and build number](http://i.imgur.com/Idkj2TT.png)
   - If you checkout from master/dev branch, please specify **commit number**
 2. Please describe the steps to **reproduce** the bug
 3. Please provide Windows version
