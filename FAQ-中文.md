@@ -1,7 +1,7 @@
 # 如何汇报 bug
 请在 [Github Issue](https://github.com/Wox-launcher/Wox/issues) 汇报 bug, 不要去论坛。
 
-报 bug 之前, 请试一下[最新的 build](#FAQ-中文#如何安装最新-build).
+报 bug 之前, 请试一下[最新的 build](#如何安装最新-build).
 
 1. 请提供 Wox 版本
   - 如果你是从 Appveyor 下载的，请提供 **build version** (e.g. 1.2.0.550)
