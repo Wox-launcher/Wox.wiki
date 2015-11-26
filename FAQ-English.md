@@ -13,3 +13,14 @@ Before you report bug, please try latest build: [history](https://ci.appveyor.co
 4. Please provide Exception info if you have.
 5. Please provide logs from `Wox\Logs` if you have.
 6. Please provide screenshot if you have
+
+# How to install latest build
+
+1. Go to [history](https://ci.appveyor.com/project/qianlifeng/wox/history)
+2. Choose **top green** build for **master** branch
+![master branch and build number](http://i.imgur.com/Idkj2TT.png)
+
+3. Click artifacts
+4. Click release-binary.zip. 
+
+![artifacts and release-binary.zip](http://i.imgur.com/NDrbkuk.png)
