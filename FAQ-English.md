@@ -5,7 +5,7 @@ Please report bug in [Github Issue](https://github.com/Wox-launcher/Wox/issues).
 Before you report any bugs, please try [latest build](#how-to-install-latest-build).
 
 1. Please specify Wox version
-  - If you download from Appveyor, please specify **build version** (e.g. 1.2.0.550)
+  - If you download from Appveyor, please specify **build number** (e.g. 1.2.0.550)
   - If you checkout from master/dev branch, please specify **commit number**
 2. Please describe the steps to **reproduce** the bug
 3. Please provide Windows version
