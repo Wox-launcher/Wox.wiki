@@ -5,6 +5,7 @@
 
 1. 请提供 Wox 版本
   - 如果你是从 Appveyor 下载的，请提供 **build number** (e.g. 1.2.0.550)
+  ![master branch and build number](http://i.imgur.com/Idkj2TT.png)
   - 如果你是从 master/dev branch checkout 的，请提供 **commit number**
 2. 请提供如何**重现** bug 的步骤
 3. 请提供 Windows 版本
