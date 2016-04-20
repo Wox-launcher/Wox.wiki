@@ -14,4 +14,4 @@
 
 # 如何安装最新 build
 
-去 [Release](https://github.com/Wox-launcher/Wox/releases) 下载橘红色标签的 `Pre-release`
+去 [Release](https://github.com/Wox-launcher/Wox/releases) 下载橘红色标签的 **Pre-release**
