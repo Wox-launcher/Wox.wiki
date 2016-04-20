@@ -5,8 +5,7 @@ Please report bug in [Github Issue](https://github.com/Wox-launcher/Wox/issues).
 Before you report any bugs, please try [latest build](#how-to-install-latest-build).
 
 1. Please specify Wox version
-  - If you download from Appveyor, please specify **build number** (e.g. 1.2.0.550)
-  ![master branch and build number](http://i.imgur.com/Idkj2TT.png)
+  - If you download from Github Releases, please specify **build number** (e.g. 1.2.550)
   - If you checkout from master/dev branch, please specify **commit number**
 2. Please describe the steps to **reproduce** the bug
 3. Please provide Windows version
@@ -16,11 +15,4 @@ Before you report any bugs, please try [latest build](#how-to-install-latest-bui
 
 # How to install latest build
 
-1. Go to [history](https://ci.appveyor.com/project/qianlifeng/wox/history)
-2. Choose **top green** build for **master** branch
-![master branch and build number](http://i.imgur.com/Idkj2TT.png)
-
-3. Click artifacts
-4. Click release-binary.zip. 
-
-![artifacts and release-binary.zip](http://i.imgur.com/NDrbkuk.png)
+Please go to [Releases](https://github.com/Wox-launcher/Wox/releases) to downlaod **Pre-release**
