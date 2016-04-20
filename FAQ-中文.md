@@ -15,11 +15,4 @@
 
 # 如何安装最新 build
 
-1. 点 [history](https://ci.appveyor.com/project/qianlifeng/wox/history)
-2. 选 **最上面**的**绿色**的 **master** branch 的 build 
-![master branch and build number](http://i.imgur.com/Idkj2TT.png)
-
-3. 点 artifacts
-4. 点 release-binary.zip. 
-
-![artifacts and release-binary.zip](http://i.imgur.com/NDrbkuk.png)
+去 [Release](https://github.com/Wox-launcher/Wox/releases) 下载橘红色标签的 `Pre-release`
