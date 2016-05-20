@@ -2,10 +2,9 @@
 Please report bug in [Github Issue](https://github.com/Wox-launcher/Wox/issues). Don't go to forums.
 
 
-Before you report any bugs, please try  **Pre-release** in [Releases](https://github.com/Wox-launcher/Wox/releases)
+Before you report any bugs try search existing issues
 
 1. Please specify Wox version
-  - If you download from Github Releases, please specify **build number** (e.g. 1.2.550)
   - If you checkout from master/dev branch, please specify **commit number**
 2. Please describe the steps to **reproduce** the bug
 3. Please provide Windows version
