@@ -1,10 +1,9 @@
 # 如何汇报 bug
 请在 [Github Issue](https://github.com/Wox-launcher/Wox/issues) 汇报 bug, 不要去论坛。
 
-报 bug 之前, 请试一下 [Release](https://github.com/Wox-launcher/Wox/releases) 橘红色标签的 **Pre-release**
+报 bug 之前搜索一下已经有的 issue
 
 1. 请提供 Wox 版本
-  - 如果你是从 Github Releases 下载的，请提供 **build number** (e.g. 1.2.0.550)
   - 如果你是从 master/dev branch checkout 的，请提供 **commit number**
 2. 请提供如何**重现** bug 的步骤
 3. 请提供 Windows 版本
