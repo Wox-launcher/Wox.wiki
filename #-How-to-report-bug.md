@@ -1,4 +1,3 @@
-# How to report bug
 Please report bug in [Github Issue](https://github.com/Wox-launcher/Wox/issues). Don't go to forums.
 
 
