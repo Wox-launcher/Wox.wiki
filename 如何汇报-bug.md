@@ -1,4 +1,3 @@
-# 如何汇报 bug
 请在 [Github Issue](https://github.com/Wox-launcher/Wox/issues) 汇报 bug, 不要去论坛。
 
 报 bug 之前搜索一下已经有的 issue
