@@ -5,8 +5,8 @@
 - [Getting started](https://github.com/Wox-launcher/Wox/wiki/Getting-started/)
  - [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
  - [Queries](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries)
- - [Settings]()
- - [Plugins]()
+ - [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
+ - [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
 
 **Themes**
 - [About themes]()
