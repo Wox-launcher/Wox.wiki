@@ -39,9 +39,8 @@ All plugins have the following options available:
 
 ![themes tab](http://imgur.com/2RuVHhM.png)
 
-Here you can change how Wox looks. You can choose a theme as well as change the fonts to something you like! 
+Here you can change how Wox looks. You can choose a theme as well as change the fonts to something you like.
 
-[You can learn more about themes here](https://github.com/Wox-launcher/Wox/wiki/Themes.-About themes.)
 
 ### Hotkey tab
 
