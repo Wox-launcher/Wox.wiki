@@ -1,13 +1,13 @@
-### General
+**General**
 - [Introduction]()
 - [How to use]()
 
-### Themes
+**Themes**
 - [About themes]()
 - [Installing themes]()
 - [Creating your own theme]()
 
-### Plugins
+**Plugins**
 - [Plugin management]()
  - [Installing plugins]()
  - [Uninstalling plugins]()
