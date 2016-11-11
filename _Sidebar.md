@@ -1,8 +1,8 @@
 **[Main Page](https://github.com/Wox-launcher/Wox/wiki)**
 
 **General**
-- [Introduction](https://github.com/Wox-launcher/Wox/wiki/Introduction/)
-- [Getting started](https://github.com/Wox-launcher/Wox/wiki/Getting-started/)
+- [Introduction](https://github.com/Wox-launcher/Wox/wiki/Introduction)
+- [Getting started](https://github.com/Wox-launcher/Wox/wiki/Getting-started)
  - [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
  - [Queries](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries)
  - [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
@@ -19,7 +19,6 @@
  - [Calculator plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Calculator)
  - [URL plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-URL)
  - [Color plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Color)
-
 - [Creating your own plugins]()
  - [Basic concepts]()
  - [C# plugins]()
