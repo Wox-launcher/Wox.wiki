@@ -8,6 +8,8 @@ Lets try launching an application as your first query. In this example we will b
 
 Type the name of the application into the query bar and hit enter. Your application should be launched now. 
 
+![app launch](http://imgur.com/Dz16Fvy.png)
+
 ### Fuzzy matching
 Wox supports fuzzy matching for your queries. This means that your query does not need to be 100% accurate in order to be matched. For example, typing in `ctrlpnl` will match **Control Panel**, try it now. 
 
@@ -24,3 +26,4 @@ Thanks to Wox using Everything Search for file searches you can also search for 
 You can also perform web searches on different websites through Wox as well as get suggestions right from your search engine. For further information please check the Web Search plugin page here. 
 
 
+**[Back to the main Getting Started page](https://github.com/Wox-launcher/Wox/wiki/Getting-started)**
