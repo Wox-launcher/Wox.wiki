@@ -13,6 +13,7 @@ All files that you will need for a complete Wox installation are linked in the d
 
 ### NET Framework
 If you are on Windows 10 you can skip this step.
+
 Unless you are sure you have .NET Framework 4.5.2 installed, [download it here](https://www.microsoft.com/en-us/download/details.aspx?id=42643).
 
 ### Everything Search installation
