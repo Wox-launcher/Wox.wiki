@@ -6,14 +6,22 @@ All files that you will need for a complete Wox installation are linked in the d
 
 ### Everything Search installation
 
-Wox's file search functionality is powered by [Everything Search](https://www.voidtools.com/). You can skip this step if you already have it installed. Otherwise, download the binary file named `Everything-x.x.x....Setup.exe` and install it first. 
+Wox's file search functionality is powered by [Everything Search](https://www.voidtools.com/). You can skip this step if you already have it installed or if you do not want the file search functionality (we heavily recommend it though, it's awesome!)
+
+To install Everything Search download the binary named `Everything-x.x.x....Setup.exe` from the releases page and install it. 
 ### Python installation (optional) 
 
-While most plugins are written in C# Wox does support Python plugins. If you do not want to install Python right now this can be done later. Otherwise, download the `Python-3.5.1` binary file and install it. 
+While most plugins are written in C# Wox does support Python plugins. 
+If you do not want to install Python right now this can be done later. 
+
+To install Python download the binary named `Python-3.5.1.exe` from the releases page and install it. 
 
 ### Wox installation
-Download the Wox installer linked as `Wox-1.3.xxx.exe` (not the `Wox-1.3.xxx-full.nupkg`) and launch it. You may receive a Windows warning you that the file is untrusted due to the abscence of code signing. 
+Download the Wox installer. The link for it should look as follows `Wox-1.3.xxx.exe` (not the `Wox-1.3.xxx-full.nupkg`). Once downloaded, run it. 
 
+You may receive a warning from Windows that the file is untrusted. This is because we do not code sign our binaries at the time of writing (11.11.2016) 
+
+### Installation complete
 If everything went well, you should see Wox's main window:
 
 ![postinstall](http://imgur.com/16atErC.jpg)
