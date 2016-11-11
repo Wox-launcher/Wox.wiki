@@ -1,8 +1,12 @@
 **[Main Page](https://github.com/Wox-launcher/Wox/wiki)**
 
 **General**
-- [Introduction]()
-- [Getting started]()
+- [Introduction](https://github.com/Wox-launcher/Wox/wiki/Introduction/)
+- [Getting started](https://github.com/Wox-launcher/Wox/wiki/Getting-started/)
+ - [Installation]()
+ - [Using queries]()
+ - [Settings]()
+ - [Plugins]()
 
 **Themes**
 - [About themes]()
