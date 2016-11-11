@@ -9,13 +9,14 @@
  - [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
 
 **Plugins**
-- [Default Plugins]()
- - [Program plugin]()
+- [Default Plugins](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins)
+ - [Program plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Program-plugin)
+ - [Everything Search plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Everything-Search)
+ - [Control panel plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Control-Panel-plugin)
+ - [Web search plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Web-Search)
  - [Color plugin]()
- - [Control panel plugin]()
  - [Calculator plugin]()
  - [URL plugin]()
- - [Web search plugin]()
  - [Commandline plugin]()
  - [Folder plugin]()
  - [Indicator plugin]()
