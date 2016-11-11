@@ -11,11 +11,12 @@
  - [Creating issues]()
  - [Contributing to the project]()
  - [Develop a plugin]()
-
+<!--- Temp disable
 **Themes**
 - [About themes]()
 - [Installing themes]()
 - [Creating your own theme]()
+--->
 
 **Plugins**
 - [Default Plugins]()
