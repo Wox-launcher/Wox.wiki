@@ -4,11 +4,11 @@ Wox supports different queries that allow you to do a big variety of things out 
 Support for more queries can be added by installing plugins, but for now we will go over the basics. 
 
 This page covers the following:
-- [Your first query](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#your-first-query)
-- [Fuzzy matching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#fuzzy-matching)
-- [File searching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#file-searching)
-- [Web searching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#web-searching)
-- [Contextual menu](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#contextual-menu)
+- [Your first query](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage#your-first-query)
+- [Fuzzy matching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage#fuzzy-matching)
+- [File searching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage#file-searching)
+- [Web searching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage#web-searching)
+- [Contextual menu](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage#contextual-menu)
 
 ### Your first query
 Lets try launching an application as your first query. In this example we will be launching _Google Chrome_ but any application of your choice will work just fine. 
