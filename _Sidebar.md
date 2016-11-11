@@ -1,3 +1,5 @@
+**[Main Page](https://github.com/Wox-launcher/Wox/wiki)**
+
 **General**
 - [Introduction]()
 - [How to use]()
