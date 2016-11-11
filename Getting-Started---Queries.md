@@ -1,0 +1,26 @@
+### Introduction
+Wox supports different queries that allow you to do a big variety of things out of the box. 
+
+Support for more queries can be added by installing plugins, but for now we will go over the basics. 
+
+### Your first query
+Lets try launching an application as your first query. In this example we will be launching _Google Chrome_ but any application of your choice will work just fine. 
+
+Type the name of the application into the query bar and hit enter. Your application should be launched now. 
+
+### Fuzzy matching
+Wox supports fuzzy matching for your queries. This means that your query does not need to be 100% accurate in order to be matched. For example, typing in `ctrlpnl` will match **Control Panel**, try it now. 
+
+![fuzzy matching](http://imgur.com/HVDSCEA.jpg)
+
+### File searching
+To search for a file you can also just input the name of the file that you need. Try searching for some files now. 
+
+Thanks to Wox using Everything Search for file searches you can also search for files that are in specific folders, partial file matches, etc. 
+
+![file search types](http://imgur.com/2ToR2sp.png)
+
+### Web searching
+You can also perform web searches on different websites through Wox as well as get suggestions right from your search engine. For further information please check the Web Search plugin page here. 
+
+
