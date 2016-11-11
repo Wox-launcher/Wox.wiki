@@ -10,9 +10,9 @@
 
 **Plugins**
 - [Default Plugins](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins)
- - [Program plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Program-plugin)
+ - [Program plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Program)
  - [Everything Search plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Everything-Search)
- - [Control panel plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Control-Panel-plugin)
+ - [Control panel plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Control-Panel)
  - [Web search plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Web-Search)
  - [Color plugin]()
  - [Calculator plugin]()
