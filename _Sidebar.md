@@ -2,7 +2,7 @@
 
 **General**
 - [Introduction]()
-- [How to use]()
+- [Getting started]()
 
 **Themes**
 - [About themes]()
