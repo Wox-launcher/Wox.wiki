@@ -13,6 +13,8 @@ This page covers the following:
 ### Your first query
 Lets try launching an application as your first query. In this example we will be launching _Google Chrome_ but any application of your choice will work just fine. 
 
+Open Wox by using the hotkey, the default hotkey <kbd>Alt</kbd>+<kbd>Space</kbd>
+
 Type the name of the application into the query bar and hit enter. Your application should be launched now. 
 
 ![app launch](http://imgur.com/Dz16Fvy.png)
