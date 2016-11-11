@@ -2,6 +2,6 @@ Welcome to Wox's getting started guide. It was created to help users and develop
 
 The guide covers the following topics:
 - [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
-- [Queries](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries)
+- [Usage](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage)
 - [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
 - [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
