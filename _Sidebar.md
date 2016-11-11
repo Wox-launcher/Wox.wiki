@@ -3,8 +3,8 @@
 **General**
 - [Introduction](https://github.com/Wox-launcher/Wox/wiki/Introduction/)
 - [Getting started](https://github.com/Wox-launcher/Wox/wiki/Getting-started/)
- - [Installation]()
- - [Using queries]()
+ - [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
+ - [Queries](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries)
  - [Settings]()
  - [Plugins]()
 
