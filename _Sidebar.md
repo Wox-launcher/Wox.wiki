@@ -19,7 +19,3 @@
  - [Calculator plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Calculator)
  - [URL plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-URL)
  - [Color plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Color)
-- [Creating your own plugins]()
- - [Basic concepts]()
- - [C# plugins]()
- - [Python plugins]()
