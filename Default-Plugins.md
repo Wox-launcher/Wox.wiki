@@ -6,12 +6,12 @@ Default plugins can be uninstalled, but there is no way of reinstalling them apa
 
 List of default plugins:
 **Plugins**
-- [Program plugin]()
-- [Color plugin]()
-- [Control panel plugin]()
-- [Calculator plugin]()
-- [URL plugin]()
-- [Web search plugin]()
-- [Commandline plugin]()
-- [Folder plugin]()
-- [Indicator plugin]()
+ - [Program plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Program)
+ - [Everything Search plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Everything-Search)
+ - [Control panel plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Control-Panel)
+ - [Web search plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Web-Search)
+ - [Folder plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Folder)
+ - [Shell plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Command-line)
+ - [Calculator plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Calculator)
+ - [URL plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-URL)
+ - [Color plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Color)
