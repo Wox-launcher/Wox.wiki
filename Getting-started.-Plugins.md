@@ -27,3 +27,6 @@ To uninstall a plugin toggle Wox and type `wpm uninstall`. This will show a list
 ![uninstall plugin](http://imgur.com/pi1KTdw.png)
 
 Choose the plugin you want to uninstall and Wox will ask you if you really want to get rid of it. Once you confirm, Wox will also ask if you want to restart Wox. The plugin is not completely uninstalled until you restart Wox. 
+
+
+**[Back to the main Getting Started page](https://github.com/Wox-launcher/Wox/wiki/Getting-started)**
