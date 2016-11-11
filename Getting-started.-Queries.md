@@ -3,6 +3,13 @@ Wox supports different queries that allow you to do a big variety of things out 
 
 Support for more queries can be added by installing plugins, but for now we will go over the basics. 
 
+This page covers the following:
+- [Your first query](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#your-first-query)
+- [Fuzzy matching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#fuzzy-matching)
+- [File searching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#file-searching)
+- [Web searching](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#web-searching)
+- [Contextual menu](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries#contextual-menu)
+
 ### Your first query
 Lets try launching an application as your first query. In this example we will be launching _Google Chrome_ but any application of your choice will work just fine. 
 
@@ -24,6 +31,17 @@ Thanks to Wox using Everything Search for file searches you can also search for 
 
 ### Web searching
 You can also perform web searches on different websites through Wox as well as get suggestions right from your search engine. For further information please check the Web Search plugin page here. 
+
+### Contextual menu
+Wox also supports a contextual menu that reacts different depending on which query result your selection is on.
+
+To open the contextual menu press **shift+enter** on the entry you want the menu on. You can also right click the entry.
+
+Contextual menu for "Chrome" (Program plugin)
+![](http://imgur.com/jk78Qa8.png)
+
+Contextual menu for "resume.pdf" (Everything Search plugin)
+![](http://imgur.com/2IHvhf7.png)
 
 
 **[Back to the main Getting Started page](https://github.com/Wox-launcher/Wox/wiki/Getting-started)**
