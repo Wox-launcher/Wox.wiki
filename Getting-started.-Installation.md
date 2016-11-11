@@ -1,6 +1,12 @@
 This is a short installation guide that covers the whole installation process with all of Wox's dependencies. 
 
-### Downloading Wox and other tools
+This page covers the following topics:
+- [Where to download Wox?](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#where-to-download-wox)
+- [Everything Search installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#everything-search-installation)
+- [Python installation (optional)](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#python-installation-optional)
+- [Wox installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#python-installation-optional)
+
+### Where to download Wox?
 Start by navigating to Wox's [latest release page here on GitHub](https://github.com/Wox-launcher/Wox/releases/latest).
 All files that you will need for a complete Wox installation are linked in the download section. The install order is the following: 
 
