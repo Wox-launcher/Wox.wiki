@@ -37,7 +37,7 @@ You can also perform web searches on different websites through Wox as well as g
 ### Contextual menu
 Wox also supports a contextual menu that reacts different depending on which query result your selection is on.
 
-To open the contextual menu press **shift+enter** on the entry you want the menu on. You can also right click the entry.
+To open the contextual menu press <kbd>Shift</kbd>+<kbd>Enter</kbd> on the entry you want the menu on. You can also right click the entry.
 
 Contextual menu for "Chrome" (Program plugin)
 ![](http://imgur.com/jk78Qa8.png)
