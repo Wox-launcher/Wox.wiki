@@ -4,7 +4,7 @@
 - [Introduction](https://github.com/Wox-launcher/Wox/wiki/Introduction)
 - [Getting started](https://github.com/Wox-launcher/Wox/wiki/Getting-started)
  - [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
- - [Queries](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries)
+ - [Usage](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage)
  - [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
  - [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
 
