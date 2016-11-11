@@ -7,6 +7,10 @@
  - [Queries](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Queries)
  - [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
  - [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
+- Get involved
+ - [Creating issues]()
+ - [Contributing to the project]()
+ - [Develop a plugin]()
 
 **Themes**
 - [About themes]()
