@@ -14,10 +14,6 @@
 - [Creating your own theme]()
 
 **Plugins**
-- [Plugin management]()
- - [Installing plugins]()
- - [Uninstalling plugins]()
- - [Updating plugins]()
 - [Default Plugins]()
  - [Program plugin]()
  - [Color plugin]()
