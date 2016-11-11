@@ -10,8 +10,12 @@ You can search for a specific hierarchy of folders or use wildcards in your quer
 
 The only setting available for the plugin is the ability to set the working directory of the application to it's location in the case of selecting an executable file. 
 
+## Example queries
 
-## Examples
+- `\etc\hosts` finds a "hosts" file that is in a directory called "etc"
+- `*cv*.pdf` finds a file that contains "cv" in it's name and ends with ".pdf"
+
+## Screenshots
 ![file search types](http://imgur.com/2ToR2sp.png)
 
 Using a keyword in front
