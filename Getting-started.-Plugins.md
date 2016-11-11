@@ -2,6 +2,10 @@
 
 One of the most valuable features of Wox is that apart from coming with plugins out of the box it also supports user created plugins which makes Wox completely extendable and any functionality of Wox replaceable by a custom plugin. 
 
+This page covers the following topics:
+- [How to install user created plugins?](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins#how-to-install-user-created-plugins)
+- [How to uninstall plugins?](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins#how-to-uninstall-plugins)
+
 ### How to install user created plugins? 
 
 There are two ways to install Wox plugins. One is via the website and the other one is through Wox itself.
