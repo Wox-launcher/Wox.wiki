@@ -2,6 +2,7 @@ This is a short installation guide that covers the whole installation process wi
 
 This page covers the following topics:
 - [Where to download Wox?](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#where-to-download-wox)
+- [NET Framework](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#net-framework)
 - [Everything Search installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#everything-search-installation)
 - [Python installation (optional)](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#python-installation-optional)
 - [Wox installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation#python-installation-optional)
@@ -9,6 +10,10 @@ This page covers the following topics:
 ### Where to download Wox?
 Start by navigating to Wox's [latest release page here on GitHub](https://github.com/Wox-launcher/Wox/releases/latest).
 All files that you will need for a complete Wox installation are linked in the download section. The install order is the following: 
+
+### NET Framework
+If you are on Windows 10 you can skip this step.
+Unless you are sure you have .NET Framework 4.5.2 installed, [download it here](https://www.microsoft.com/en-us/download/details.aspx?id=42643).
 
 ### Everything Search installation
 
