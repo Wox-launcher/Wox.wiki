@@ -39,6 +39,8 @@ Wox also supports a contextual menu that reacts different depending on which que
 
 To open the contextual menu press <kbd>Shift</kbd>+<kbd>Enter</kbd> on the entry you want the menu on. You can also right click the entry.
 
+To close the contextual menu press <kbd>Esc</kbd>.
+
 Contextual menu for "Chrome" (Program plugin)
 ![](http://imgur.com/jk78Qa8.png)
 
