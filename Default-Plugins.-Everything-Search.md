@@ -12,8 +12,8 @@ The only setting available for the plugin is the ability to set the working dire
 
 ## Example queries
 
-- `\etc\hosts` finds a "hosts" file that is in a directory called "etc"
-- `*cv*.pdf` finds a file that contains "cv" in it's name and ends with ".pdf"
+- `\etc\hosts` - finds a "hosts" file that is in a directory called "etc"
+- `*cv*.pdf` - finds a file that contains "cv" in it's name and ends with ".pdf"
 
 ## Screenshots
 ![file search types](http://imgur.com/2ToR2sp.png)
