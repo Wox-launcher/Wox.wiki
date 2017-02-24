@@ -9,3 +9,7 @@ The contents of the wiki are based on the a initial version of the documentation
 
 ## Where to start? 
 [Visit our getting started page to get to know Wox](https://github.com/Wox-launcher/Wox/wiki/Getting-started)
+
+## FAQ
+- how to reset?: delete `%APPDATA%\Wox\`
+- where is log?: `%APPDATA%\Wox\Logs`
