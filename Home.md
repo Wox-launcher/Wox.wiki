@@ -1,15 +1,15 @@
+# Welcome
 
+This is the new documentation based on the old one (http://doc.getwox.com/en/).
 
-# Welcome / [中文文档](http://doc.getwox.com/zh/)
+不幸的是，中文文档没人更新，还在老地方 (http://doc.getwox.com/zh/)
 
-This wiki contains all basic information on how to use Wox, what functionality Wox has as well as docs on creating new plugins. Please use the sidebar for navigation. 
-
-### About this wiki
-The contents of the wiki are based on the a initial version of the documentation stored at [GetWox](http://doc.getwox.com/). There you can also find a chinese version of the docs.
-
-## Where to start? 
-[Visit our getting started page to get to know Wox](https://github.com/Wox-launcher/Wox/wiki/Getting-started)
+The guide covers the following topics:
+- [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
+- [Usage](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage)
+- [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
+- [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
 
 ## FAQ
-- how to reset?: delete `%APPDATA%\Wox\`
-- where is log?: `%APPDATA%\Wox\Logs`
+- How to reset?: delete `%APPDATA%\Wox\`
+- Where is log?: `%APPDATA%\Wox\Logs`
