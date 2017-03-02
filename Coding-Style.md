@@ -15,7 +15,7 @@ English：[translation1](http://www.microsofttranslator.com/bv.aspx?from=zh-CHS&
 
 1. 不用 `get`，表示取数据懂函数直接描述动作，例：message_from_file()。 
 2. 不用 `set`，应用 property 替代。 
-3. 除非特殊情况，几乎不使用 is， 例：`is_valid() -> valid()`
-4. 对于完成一定动作的函数，使用对应动词，例：`print_messages()`
-5. 对于返回指定格式或类型的值的函数，使用对应名词 和/或 形容词（的组合），例：`FormattedTime`
-6. 不要使用 self
+3. 除非特殊情况，几乎不使用 is， 例：`is_valid() -> valid()`。
+4. 对于完成一定动作的函数，使用对应动词，例：`print_messages()`。
+5. 对于返回指定格式或类型的值的函数，使用对应名词 和/或 形容词的组合，例：`FormattedTime`。
+6. 不要使用 self。
