@@ -16,3 +16,4 @@ The guide covers the following topics:
 
 ## MISC
 - Issue label: https://github.com/Wox-launcher/Wox/wiki/Issue-Labels
+- Coding Style: https://github.com/Wox-launcher/Wox/wiki/Coding-Style
