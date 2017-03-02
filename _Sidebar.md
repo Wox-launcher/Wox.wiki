@@ -1,11 +1,10 @@
 **[Main Page](https://github.com/Wox-launcher/Wox/wiki)**
 
 **General**
-- [Getting started](https://github.com/Wox-launcher/Wox/wiki/Getting-started)
- - [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
- - [Usage](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage)
- - [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
- - [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
+- [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
+- [Usage](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage)
+- [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
+- [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
 
 **Plugins**
 - [Default Plugins](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins)
