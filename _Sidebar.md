@@ -20,5 +20,5 @@
  - [Color plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Color)
 
 **MiSC**
-[Issue label](https://github.com/Wox-launcher/Wox/wiki/Issue-Labels)
-[Coding Style](https://github.com/Wox-launcher/Wox/wiki/Coding-Style)
+- [Issue label](https://github.com/Wox-launcher/Wox/wiki/Issue-Labels)
+- [Coding Style](https://github.com/Wox-launcher/Wox/wiki/Coding-Style)
