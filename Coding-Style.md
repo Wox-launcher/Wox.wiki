@@ -7,7 +7,7 @@ English：[translation1](http://www.microsofttranslator.com/bv.aspx?from=zh-CHS&
 
 1. Use noun instead of get when function return result. e.g. `MessageFromFile()`, `FormattedTime()`
 2. Use property instead of set.
-3. User adjective instead of is. e.g. `is_valid() -> valid()`
+3. Use adjective instead of is. e.g. `is_valid() -> valid()`
 4. Use verb when there is no return result. e.g. `PrintMessages()`
 5. Don't use self
 
