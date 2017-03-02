@@ -1,7 +1,0 @@
-Welcome to Wox's getting started guide. It was created to help users and developers getting started with Wox by going through the basics. 
-
-The guide covers the following topics:
-- [Installation](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Installation)
-- [Usage](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Usage)
-- [Settings](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Settings)
-- [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
