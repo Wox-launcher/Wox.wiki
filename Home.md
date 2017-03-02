@@ -15,5 +15,5 @@ The guide covers the following topics:
 - Where is log?: `%APPDATA%\Wox\Logs`
 
 ## MISC
-- Issue label: https://github.com/Wox-launcher/Wox/wiki/Issue-Labels
-- Coding Style: https://github.com/Wox-launcher/Wox/wiki/Coding-Style
+- [Issue label](https://github.com/Wox-launcher/Wox/wiki/Issue-Labels)
+- [Coding Style](https://github.com/Wox-launcher/Wox/wiki/Coding-Style)
