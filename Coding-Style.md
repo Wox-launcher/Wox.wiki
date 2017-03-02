@@ -6,12 +6,16 @@ English：[translation1](http://www.microsofttranslator.com/bv.aspx?from=zh-CHS&
 # Naming style
 
 1. Use noun instead of get when function return result. e.g. `MessageFromFile`, `FormattedTime`
-2. Use verb when there is no return result. e.g. `PrintMessages`
-3. Don't use self
+2. Use property instead of set.
+3. User adjective instead of is. e.g. `is_valid() -> valid()`
+4. Use verb when there is no return result. e.g. `PrintMessages`
+5. Don't use self
 
 # 命名规则
 
-1. 不要用 get 作为函数名，表示取数据懂函数直接描述动作，例：`MessageFromFile`
-2. 对于完成一定动作的函数，使用对应动词，例：`PrintMessages`
-3. 对于返回指定格式或类型的值的函数，使用对应名词 和/或 形容词（的组合），例：`FormattedTime`
-4. 不要使用 self
+1. 不用 `get`，表示取数据懂函数直接描述动作，例：message_from_file()。 
+2. 不用 `set`，应用 property 替代。 
+3. 除非特殊情况，几乎不使用 is， 例：`is_valid() -> valid()`
+4. 对于完成一定动作的函数，使用对应动词，例：`print_messages()`
+5. 对于返回指定格式或类型的值的函数，使用对应名词 和/或 形容词（的组合），例：`FormattedTime`
+6. 不要使用 self
