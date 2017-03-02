@@ -11,8 +11,8 @@ The guide covers the following topics:
 - [Plugins](https://github.com/Wox-launcher/Wox/wiki/Getting-started.-Plugins)
 
 ## FAQ
-- How to reset?: delete `%APPDATA%\Wox\`
-- Where is log?: `%APPDATA%\Wox\Logs`
+- Reset Wox: delete `%APPDATA%\Wox`
+- Log location: `%APPDATA%\Wox\Logs`
 
 ## MISC
 - [Issue label](https://github.com/Wox-launcher/Wox/wiki/Issue-Labels)
