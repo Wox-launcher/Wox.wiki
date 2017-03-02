@@ -18,3 +18,7 @@
  - [Calculator plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Calculator)
  - [URL plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-URL)
  - [Color plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Color)
+
+**MiSC**
+[Issue label](https://github.com/Wox-launcher/Wox/wiki/Issue-Labels)
+[Coding Style](https://github.com/Wox-launcher/Wox/wiki/Coding-Style)
