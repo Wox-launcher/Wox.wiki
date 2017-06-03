@@ -38,4 +38,4 @@ If everything went well, you should see Wox's main window:
 
 ![postinstall](http://imgur.com/16atErC.jpg)
 
-**[Back to the main Getting Started page](https://github.com/Wox-launcher/Wox/wiki/Getting-started)**
+**[Back to the main Getting Started page](https://github.com/Wox-launcher/Wox/wiki)**
