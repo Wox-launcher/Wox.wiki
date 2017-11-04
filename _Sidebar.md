@@ -18,6 +18,9 @@
  - [URL plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-URL)
  - [Color plugin](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins.-Color)
 
+**Themes**
+- [Installing a theme](https://github.com/Wox-launcher/Wox/wiki/Themes.-Installing-a-theme)
+
 **MiSC**
 - [Issue label](https://github.com/Wox-launcher/Wox/wiki/Issue-Labels)
 - [Coding Style](https://github.com/Wox-launcher/Wox/wiki/Coding-Style)
