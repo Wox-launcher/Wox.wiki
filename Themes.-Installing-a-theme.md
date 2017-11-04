@@ -1,0 +1,1 @@
+After you have downloaded a theme (e.g. via http://www.getwox.com/theme/builder), install it by renaming the file to the name of the theme and putting it in `%LOCALAPPDATA%\Wox\app-X.X.XXX\Themes` (change `X.X.XXX` to the version number).
