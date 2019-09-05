@@ -48,4 +48,4 @@ Contextual menu for "resume.pdf" (Everything Search plugin)
 ![](http://imgur.com/2IHvhf7.png)
 
 
-**[Back to the main Getting Started page](https://github.com/Wox-launcher/Wox/wiki/Getting-started)**
+**[Back to the main Getting Started page](https://github.com/Wox-launcher/Wox/wiki)**
