@@ -1,7 +1,5 @@
 # Welcome
-# NOTE: THE REPO IS NO LONGER KEEPED(此仓库已经许久不再更新)
-# New version of `WOX` is in [REPO](https://github.com/jjw24/Wox) (https://github.com/jjw24/Wox)
-## 新的分支在上述链接中继续更新
+
 
 This is the new documentation based on the old one (http://doc.getwox.com/en/).
 
